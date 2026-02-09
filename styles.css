@@ -1,0 +1,113 @@
+:root{
+    --pad: 14px;
+    --radius: 12px;
+    --text: #111;
+    --muted: #666;
+    --bg: #f5f6f8;
+    --card: #ffffff;
+}
+*{ box-sizing: border-box; }
+body{
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+}
+
+/* Barra superior */
+.app-header{
+    padding: var(--pad);
+    font-weight: 700;
+    background: var(--card);
+    border-bottom: 1px solid #e6e6e6;
+}
+/* Contenido principal */
+.app-content{
+    padding: var(--pad);
+}
+
+/* Tarjeta */
+.card{
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: var(--pad);
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+/* Boton base */
+.btn{
+    width: 100%;
+    border: 0;
+    border-radius: var(--radius);
+    padding: 12px;
+    font-weight: 700;
+}
+
+title{
+    margin: 0 0 6px 0;
+}
+.muted{
+    margin: 0 0 12px 0;
+    color: var(--muted);
+}
+
+lbl{
+    display: block;
+    margin: 10px 0 6px 0;
+    font-size: 0.95em;
+}
+.inp{
+    width: 100%;
+    padding: 11px;
+    border-radius: var(--radius);
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.inp:focus{
+    border-color: #1e5eff;
+}
+
+.btn-primary{
+    background: #1e5eff;
+    color: white;
+}
+.btn:active{
+    transform: scale(0.99);
+}
+
+.title{ margin: 0 0 6px 0; }
+.muted{ margin: 0 0 12px 0; color: var(--muted); }
+.lbl{
+    display: block;
+    margin: 10px 0 6px 0;
+    font-size: 0.95em;
+}
+.inp{
+    width: 100%;
+    padding: 11px;
+    border-radius: var(--radius);
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+btn-primary{
+    background: #1e5eff;
+    color: white;
+    margin-top: 14px;
+}
+/* Cuando el usuario toca (tap) */
+.btn:active{
+    transform: scale(0.99);
+}
+/* Cuando el usuario selecciona un input */
+.inp:focus{
+    border-color: #1e5eff;
+}
+
+/* Mejora para pantallas mas grandes */
+@media (min-width: 768px){
+.app-content{
+    max-width: 420px;
+    margin: 0 auto;
+    }
+}
